@@ -119,7 +119,7 @@ Visualization Manager:
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
-    Fixed Frame: robot_base_footprint
+    Fixed Frame: $(var frame_prefix)base_footprint
     Frame Rate: 30
   Name: root
   Tools:
@@ -150,7 +150,7 @@ Visualization Manager:
       Name: Current View
       Near Clip Distance: 0.009999999776482582
       Pitch: 0.6597966551780701
-      Target Frame: robot_base_footprint
+      Target Frame: $(var frame_prefix)base_footprint
       Value: Orbit (rviz_default_plugins)
       Yaw: 1.556999683380127
     Saved: ~
