@@ -1,7 +1,25 @@
-from moveit_configs_utils import MoveItConfigsBuilder
+import sys
+from pathlib import Path
+
+from launch import LaunchDescription
+from launch.actions import OpaqueFunction
 from moveit_configs_utils.launches import generate_move_group_launch
+
+sys.path.append(str(Path(__file__).resolve().parent))
+
+from rbrobout_moveit_launch_utils import build_moveit_config
+from rbrobout_moveit_launch_utils import declare_frame_prefix_arg
+
+
+def launch_setup(context, *args, **kwargs):
+    moveit_config = build_moveit_config(context)
+    return list(generate_move_group_launch(moveit_config).entities)
 
 
 def generate_launch_description():
-    moveit_config = MoveItConfigsBuilder("rbrobout_plus", package_name="rbrobout_moveit_config").to_moveit_configs()
-    return generate_move_group_launch(moveit_config)
+    return LaunchDescription(
+        [
+            declare_frame_prefix_arg(),
+            OpaqueFunction(function=launch_setup),
+        ]
+    )
