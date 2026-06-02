@@ -13,12 +13,12 @@ controller_manager:
 arm_controller:
   ros__parameters:
     joints:
-      - robot_arm_shoulder_pan_joint
-      - robot_arm_shoulder_lift_joint
-      - robot_arm_elbow_joint
-      - robot_arm_wrist_1_joint
-      - robot_arm_wrist_2_joint
-      - robot_arm_wrist_3_joint
+      - $(var frame_prefix)arm_shoulder_pan_joint
+      - $(var frame_prefix)arm_shoulder_lift_joint
+      - $(var frame_prefix)arm_elbow_joint
+      - $(var frame_prefix)arm_wrist_1_joint
+      - $(var frame_prefix)arm_wrist_2_joint
+      - $(var frame_prefix)arm_wrist_3_joint
     command_interfaces:
       - position
     state_interfaces:
