@@ -15,6 +15,7 @@ Visualization Manager:
       Value: true
     - Class: moveit_rviz_plugin/MotionPlanning
       Name: MotionPlanning
+      Move Group Namespace: ""
       Planned Path:
         Loop Animation: true
         State Display Time: 0.05 s
@@ -27,7 +28,7 @@ Visualization Manager:
         Robot Alpha: 0.5
       Value: true
   Global Options:
-    Fixed Frame: robot_base_footprint
+    Fixed Frame: $(var frame_prefix)base_footprint
   Tools:
     - Class: rviz_default_plugins/Interact
     - Class: rviz_default_plugins/MoveCamera
@@ -43,7 +44,7 @@ Visualization Manager:
         Z: 0.30
       Name: Current View
       Pitch: 0.5
-      Target Frame: robot_base_footprint
+      Target Frame: $(var frame_prefix)base_footprint
       Yaw: -0.623
 Window Geometry:
   Height: 975
