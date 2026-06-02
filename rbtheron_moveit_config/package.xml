@@ -38,6 +38,7 @@
   <exec_depend>warehouse_ros_sqlite</exec_depend>
   <exec_depend>moveit_setup_assistant</exec_depend>
   <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>robotnik_common</exec_depend>
   <exec_depend>robotnik_description</exec_depend>
   <exec_depend>rviz2</exec_depend>
   <exec_depend>rviz_common</exec_depend>
